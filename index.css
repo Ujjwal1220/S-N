@@ -1,0 +1,38 @@
+#header {
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid black;
+  background-color: beige !important;
+  .logo {
+    width: 50px;
+    height: 50px;
+    padding-left: 12px;
+    padding-top: 18px;
+  }
+  .about {
+    display: flex;
+    gap: 20px;
+    padding-right: 12px;
+  }
+}
+
+#Restrocard {
+  border: 1px solid black;
+  width: 200px;
+  height: 300px;
+  padding: 0 10px;
+  .resdetails {
+    text-align: left;
+    font-size: 14px;
+  }
+}
+.res-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+.resimage {
+  width: 100%;
+  height: 100px;
+}
